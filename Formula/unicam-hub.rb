@@ -1,11 +1,11 @@
 # Rendered by .github/workflows/go.yml on every stable release and pushed to
 # nittbit/homebrew-tap as Formula/unicam-hub.rb.
-# Placeholders: 0.9.1, b55e3bf0dd83301f756379d76553d4c901249eff17086960519b0cc24cbac327, 555580690464ff8e0c398ff52f86a18e562d5a907d190cdad077ff102dafa653,
-#               e2edeacfe2b12faa5b28e804241260cb140b17c3f64b268547248a22ee694d47
+# Placeholders: 0.9.3, efc5b94d645675192428e023f873eab1c411ad6a3070ed3de2f3d78c19079d84, d14e7df3b03187d0d0051eefe468af42f7eb6a9f143c159c46ca64f538191b40,
+#               cd77d2fea9686fa4311ee6414ea151cd15aa3e3de60a014493ef66161c21ec30
 class UnicamHub < Formula
   desc "Video recording hub daemon and CLI for IP cameras and RTSP streams"
   homepage "https://unicam.app"
-  version "0.9.1"
+  version "0.9.3"
 
   # Keep @rpath dylib IDs. Otherwise Homebrew rewrites them to absolute paths and
   # ad-hoc re-signs each dylib, which breaks the .app bundle's Developer ID seal;
@@ -17,19 +17,19 @@ class UnicamHub < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.1/unicam-hub_0.9.1_macos-arm64.tar.gz"
-      sha256 "b55e3bf0dd83301f756379d76553d4c901249eff17086960519b0cc24cbac327"
+      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.3/unicam-hub_0.9.3_macos-arm64.tar.gz"
+      sha256 "efc5b94d645675192428e023f873eab1c411ad6a3070ed3de2f3d78c19079d84"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.1/unicam-hub_0.9.1_linux-arm64.tar.gz"
-      sha256 "e2edeacfe2b12faa5b28e804241260cb140b17c3f64b268547248a22ee694d47"
+      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.3/unicam-hub_0.9.3_linux-arm64.tar.gz"
+      sha256 "cd77d2fea9686fa4311ee6414ea151cd15aa3e3de60a014493ef66161c21ec30"
     end
     on_intel do
-      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.1/unicam-hub_0.9.1_linux-amd64.tar.gz"
-      sha256 "555580690464ff8e0c398ff52f86a18e562d5a907d190cdad077ff102dafa653"
+      url "https://github.com/nittbit/unicam-releases/releases/download/v0.9.3/unicam-hub_0.9.3_linux-amd64.tar.gz"
+      sha256 "d14e7df3b03187d0d0051eefe468af42f7eb6a9f143c159c46ca64f538191b40"
     end
   end
 
